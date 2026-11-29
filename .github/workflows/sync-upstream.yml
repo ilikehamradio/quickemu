@@ -1,8 +1,9 @@
 name: Sync upstream
 
 # Merges quickemu-project/quickemu master into this fork's master every 6 hours,
-# keeping the fork's zsync2 patches on top. On a merge conflict, nothing is
-# pushed and an issue is opened instead.
+# keeping the fork's zsync2 patches on top. Conflicts on files the fork deleted
+# are resolved by keeping the deletion; any other conflict pushes nothing and
+# opens an issue instead.
 #
 # Requires repo secret SYNC_TOKEN: a fine-grained PAT for this repo with
 # Contents (read/write), Workflows (read/write) and Issues (read/write).
@@ -46,7 +47,25 @@ jobs:
             exit 0
           fi
 
+          merged=false
           if git merge --no-edit -m "Merge upstream quickemu-project/quickemu master" upstream/master; then
+            merged=true
+          else
+            # Files this fork deleted on purpose (e.g. CODE_OF_CONDUCT.md) conflict
+            # whenever upstream edits them. If every conflict is of that kind
+            # ("DU": deleted by us), keep the deletion and finish the merge.
+            unmerged="$(git status --porcelain | grep -E '^(DD|AU|UD|UA|DU|AA|UU) ' || true)"
+            if [ -n "${unmerged}" ] && ! echo "${unmerged}" | grep -qv '^DU '; then
+              echo "${unmerged}" | cut -c4- | while IFS= read -r f; do
+                echo "Keeping fork deletion of ${f}"
+                git rm -q -- "${f}"
+              done
+              git commit --no-edit
+              merged=true
+            fi
+          fi
+
+          if [ "${merged}" = true ]; then
             git push origin master
             git push origin --tags
             echo "Merged and pushed upstream changes."
