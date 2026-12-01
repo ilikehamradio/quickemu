@@ -6,7 +6,8 @@ name: Sync upstream
 # opens an issue instead.
 #
 # Requires repo secret SYNC_TOKEN: a fine-grained PAT for this repo with
-# Contents (read/write), Workflows (read/write) and Issues (read/write).
+# Contents (read/write) and Workflows (read/write). Conflict issues are
+# opened with the built-in GITHUB_TOKEN.
 # The default GITHUB_TOKEN can't push upstream changes to .github/workflows.
 
 on:
@@ -16,6 +17,7 @@ on:
 
 permissions:
   contents: read
+  issues: write
 
 concurrency:
   group: sync-upstream
@@ -77,7 +79,7 @@ jobs:
       - name: Report merge conflict
         if: steps.merge.outputs.conflict == 'true'
         env:
-          GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           TITLE="Upstream sync blocked by merge conflict"
           if [ -z "$(gh issue list --state open --search "in:title \"${TITLE}\"" --json number --jq '.[].number')" ]; then
