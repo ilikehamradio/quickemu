@@ -1,41 +1,22 @@
 <!-- tailor:social-header:start -->
 <p align="center">
-  <a href="https://quickemu.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/hero-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/hero-light.svg" alt="Quickemu"></picture></a>
+  <a href="https://quickemu.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/hero-light.svg" alt="Quickemu"></picture></a>
 </p>
 <!-- tailor:social-header:end -->
 
 <!-- tailor:social-links:start -->
 <p align="center">
-  <a href="https://bsky.app/profile/wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/link-bluesky-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/link-bluesky-light.svg" alt="Bluesky"></picture></a>
-  <a href="https://wimpysworld.social/@martin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/link-mastodon-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/link-mastodon-light.svg" alt="Mastodon"></picture></a>
-  <a href="https://linkedin.com/in/martinwimpress"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://bsky.app/profile/wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/link-bluesky-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/link-bluesky-light.svg" alt="Bluesky"></picture></a>
+  <a href="https://wimpysworld.social/@martin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/link-mastodon-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/link-mastodon-light.svg" alt="Mastodon"></picture></a>
+  <a href="https://linkedin.com/in/martinwimpress"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
 </p>
 <!-- tailor:social-links:end -->
 
-<!-- tailor:social-stats:start -->
+<!-- tailor:social-community:start -->
 <p align="center">
-  <a href="https://github.com/quickemu-project/quickemu/pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/stats-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/stats-light.svg" alt="Quickemu statistics"></picture></a>
+  <a href="https://discord.com/invite/vUsydfP"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/community-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/community-light.svg" alt="Discord community"></picture></a>
 </p>
-<!-- tailor:social-stats:end -->
-
-## Install
-
-<!-- tailor:social-packages:start -->
-<p align="center">
-  <a href="https://apt.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-apt-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-apt-light.svg" alt="Debian and Ubuntu"></picture></a>
-  <a href="https://rpm.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-rpm-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-rpm-light.svg" alt="Fedora and openSUSE"></picture></a>
-  <a href="https://pkg.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-pkg-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-pkg-light.svg" alt="Arch Linux"></picture></a>
-  <br>
-  <a href="https://apk.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-apk-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-apk-light.svg" alt="Alpine Linux"></picture></a>
-  <a href="https://nix.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-nix-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/pkg-nix-light.svg" alt="Nix and NixOS"></picture></a>
-</p>
-<!-- tailor:social-packages:end -->
-
-- [Debian and Ubuntu (APT)](https://apt.wimpys.world/#quickemu)
-- [Fedora and RHEL (RPM)](https://rpm.wimpys.world/#quickemu)
-- [Arch Linux (pacman)](https://pkg.wimpys.world/#quickemu)
-- [Alpine Linux (APK)](https://apk.wimpys.world/#quickemu)
-- [Nix](https://nix.wimpys.world/#quickemu)
+<!-- tailor:social-community:end -->
 
 # About this fork
 
@@ -81,7 +62,7 @@ PKGBUILD, so `git pull` doesn't refuse to run.
 ## Other distros
 
 On other distros, follow the upstream install instructions in the
-[documentation](#documentation) below. Everything else works as it does
+[Install](#install) section below. Everything else works as it does
 upstream.
 
 # Introduction
@@ -103,7 +84,7 @@ required to run the virtual machines.
 **Today, Quickemu includes comprehensive support for [macOS](https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines),
 [Windows](https://github.com/quickemu-project/quickemu/wiki/04-Create-Windows-virtual-machines)**, most of the BSDs, novel non-Linux operating systems such as FreeDOS, Haiku, KolibriOS, OpenIndiana, ReactOS, and more.
 
-# Features
+## Features
 
 - Host support for **Linux and macOS**
 - **macOS** Sequoia, Sonoma, Ventura, Monterey, Big Sur, Catalina & Mojave
@@ -130,19 +111,37 @@ required to run the virtual machines.
 - Braille support
 - EFI (with or without SecureBoot) and Legacy BIOS boot
 
-## As featured on [Linux Matters](https://linuxmatters.sh) podcast!
+<!-- tailor:social-stats:start -->
+<p align="center">
+  <a href="https://github.com/quickemu-project/quickemu/pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/stats-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/stats-light.svg" alt="Quickemu statistics"></picture></a>
+</p>
+<!-- tailor:social-stats:end -->
 
-The presenters of Linux Matters 🐧🎙️ are the creators of each of the principal Quickemu projects. We discussed Quickemu's 2024 reboot in [Episode 30 - Quickemu Rising From the Bashes](https://linuxmatters.sh/30). <!-- and in [Episode 32 - Quick, quicker, quickest](https://linuxmatters.sh/32) [Martin](https://github.com/flexiondotorg) unveils macOS host support for [**Quickemu**](https://github.com/quickemu-project/quickemu), [Mark](https://github.com/marxjohnson) explains the origins of the [**Quickgui**](https://github.com/quickemu-project/quickgui) desktop app and upcoming improvements, and [Alan](https://github.com/popey) debuts [**Quicktest**](https://github.com/quickemu-project/quicktest); a framework for automatically testing operating systems via Quickemu -->
+## Install
 
-<div align="center">
+Install Quickemu from the first-party signed Linux package repositories, macOS (Homebrew), and Nix on `wimpys.world`. Each repository page gives the setup steps and keeps Quickemu up to date.
 
-<a href="https://linuxmatters.sh" target="_blank"><img src=".github/linuxmatters.png" alt="Linux Matters Podcast"/></a>
-<br />
-<em>Linux Matters Podcast</em>
+<!-- tailor:social-packages:start -->
+<p align="center">
+  <a href="https://apt.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-apt-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-apt-light.svg" alt="Debian and Ubuntu"></picture></a>
+  <a href="https://rpm.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-rpm-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-rpm-light.svg" alt="Fedora and openSUSE"></picture></a>
+  <a href="https://pkg.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-pkg-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-pkg-light.svg" alt="Arch Linux"></picture></a>
+  <br>
+  <a href="https://apk.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-apk-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-apk-light.svg" alt="Alpine Linux"></picture></a>
+  <a href="https://brew.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-brew-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-brew-light.svg" alt="macOS (Homebrew)"></picture></a>
+  <a href="https://nix.wimpys.world/#quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-nix-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/pkg-nix-light.svg" alt="Nix and NixOS"></picture></a>
+</p>
+<!-- tailor:social-packages:end -->
 
-</div>
+For distribution packages and installing from source, see the [Installation guide](https://github.com/quickemu-project/quickemu/wiki/01-Installation).
 
-# Quick start
+<!-- tailor:social-sponsors:start -->
+<p align="center">
+  <a href="https://github.com/sponsors/flexiondotorg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/sponsors-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/sponsors-light.svg" alt="Quickemu sponsors"></picture></a>
+</p>
+<!-- tailor:social-sponsors:end -->
+
+## Quick start
 
 [Once Quickemu is installed](https://github.com/quickemu-project/quickemu/wiki/01-Installation), there are two simple steps to create and run a virtual machine:
 
@@ -160,7 +159,7 @@ quickemu --vm nixos-unstable-minimal.conf
 
 Execute `quickget` (with no arguments) to see a list of all the supported operating systems.
 
-## Demo
+### Demo
 
 <div align="center">
 
@@ -168,7 +167,7 @@ Execute `quickget` (with no arguments) to see a list of all the supported operat
 
 </div>
 
-# Documentation
+## Documentation
 
 The wiki describes how to get up and running with Quickemu and also covers more advanced configuration and usage.
 
@@ -181,32 +180,32 @@ The wiki describes how to get up and running with Quickemu and also covers more 
 - [**Alternative frontends**](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends) 🧑‍💻
 - [**References**](https://github.com/quickemu-project/quickemu/wiki/08-References) 📚️
 
-<!-- tailor:social-community:start -->
-<p align="center">
-  <a href="https://discord.com/invite/vUsydfP"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/community-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/community-light.svg" alt="Discord community"></picture></a>
-</p>
-<!-- tailor:social-community:end -->
+## As featured on [Linux Matters](https://linuxmatters.sh) podcast!
+
+The presenters of Linux Matters 🐧🎙️ are the creators of each of the principal Quickemu projects. We discussed Quickemu's 2024 reboot in [Episode 30 - Quickemu Rising From the Bashes](https://linuxmatters.sh/30). <!-- and in [Episode 32 - Quick, quicker, quickest](https://linuxmatters.sh/32) [Martin](https://github.com/flexiondotorg) unveils macOS host support for [**Quickemu**](https://github.com/quickemu-project/quickemu), [Mark](https://github.com/marxjohnson) explains the origins of the [**Quickgui**](https://github.com/quickemu-project/quickgui) desktop app and upcoming improvements, and [Alan](https://github.com/popey) debuts [**Quicktest**](https://github.com/quickemu-project/quicktest); a framework for automatically testing operating systems via Quickemu -->
+
+<div align="center">
+
+<a href="https://linuxmatters.sh" target="_blank"><img src=".github/linuxmatters.png" alt="Linux Matters Podcast"/></a>
+<br />
+<em>Linux Matters Podcast</em>
+
+</div>
 
 <!-- tailor:social-stars:start -->
 <p align="center">
-  <a href="https://github.com/quickemu-project/quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/stars-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/stars-light.svg" alt="Quickemu star history"></picture></a>
+  <a href="https://github.com/quickemu-project/quickemu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/stars-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/stars-light.svg" alt="Quickemu star history"></picture></a>
 </p>
 <!-- tailor:social-stars:end -->
 
-<!-- tailor:social-sponsors:start -->
-<p align="center">
-  <a href="https://github.com/sponsors/flexiondotorg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/sponsors-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/sponsors-light.svg" alt="Quickemu sponsors"></picture></a>
-</p>
-<!-- tailor:social-sponsors:end -->
-
 <!-- tailor:social-contributors:start -->
 <p align="center">
-  <a href="https://github.com/quickemu-project/quickemu/graphs/contributors"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/contributors-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/contributors-light.svg" alt="Quickemu contributors"></picture></a>
+  <a href="https://github.com/quickemu-project/quickemu/graphs/contributors"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/contributors-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/contributors-light.svg" alt="Quickemu contributors"></picture></a>
 </p>
 <!-- tailor:social-contributors:end -->
 
 <!-- tailor:social-footer:start -->
 <p align="center">
-  <a href="https://tailor.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/footer-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/b242647abd328cf9ab38c744820503a210ac92e6/footer-light.svg" alt="Fitted by Tailor"></picture></a>
+  <a href="https://tailor.wimpys.world"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/quickemu-project/quickemu/social-assets/footer-light.svg" alt="Fitted by Tailor"></picture></a>
 </p>
 <!-- tailor:social-footer:end -->
