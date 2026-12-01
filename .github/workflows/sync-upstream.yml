@@ -1,9 +1,9 @@
 name: Sync upstream
 
 # Merges quickemu-project/quickemu master into this fork's master every 6 hours,
-# keeping the fork's zsync2 patches on top. Conflicts on files the fork deleted
-# are resolved by keeping the deletion; any other conflict pushes nothing and
-# opens an issue instead.
+# keeping the fork's zsync2 patches on top. Conflicts on files the fork deleted,
+# README.md and CODE_OF_CONDUCT.md are resolved in the fork's favour; any other
+# conflict pushes nothing and opens an issue instead.
 #
 # Requires repo secret SYNC_TOKEN: a fine-grained PAT for this repo with
 # Contents (read/write) and Workflows (read/write). Conflict issues are
@@ -53,17 +53,46 @@ jobs:
           if git merge --no-edit -m "Merge upstream quickemu-project/quickemu master" upstream/master; then
             merged=true
           else
-            # Files this fork deleted on purpose (e.g. CODE_OF_CONDUCT.md) conflict
-            # whenever upstream edits them. If every conflict is of that kind
-            # ("DU": deleted by us), keep the deletion and finish the merge.
-            unmerged="$(git status --porcelain | grep -E '^(DD|AU|UD|UA|DU|AA|UU) ' || true)"
-            if [ -n "${unmerged}" ] && ! echo "${unmerged}" | grep -qv '^DU '; then
-              echo "${unmerged}" | cut -c4- | while IFS= read -r f; do
+            # Resolve conflicts the fork always wins, and give up on anything else.
+            #  - Files the fork deleted on purpose (e.g. CODE_OF_CONDUCT.md):
+            #    "DU" (deleted by us) keeps the deletion.
+            #  - FAVOR_OURS files: conflicting hunks take the fork's side, while
+            #    upstream's non-conflicting changes to the file still merge in.
+            #    If the fork deleted the file, the deletion is kept.
+            FAVOR_OURS="README.md CODE_OF_CONDUCT.md"
+            unresolved=""
+            while IFS= read -r line; do
+              [ -z "${line}" ] && continue
+              st="${line:0:2}"; f="${line:3}"
+              if [ "${st}" = "DU" ] || [ "${st}" = "DD" ]; then
                 echo "Keeping fork deletion of ${f}"
                 git rm -q -- "${f}"
-              done
+              elif [[ " ${FAVOR_OURS} " == *" ${f} "* ]]; then
+                if ! git cat-file -e ":2:${f}" 2>/dev/null; then
+                  echo "Keeping fork deletion of ${f}"
+                  git rm -q -- "${f}"
+                else
+                  echo "Resolving ${f} in favour of the fork"
+                  tmp="$(mktemp -d)"
+                  git show ":2:${f}" > "${tmp}/ours"
+                  git show ":1:${f}" > "${tmp}/base" 2>/dev/null || : > "${tmp}/base"
+                  git show ":3:${f}" > "${tmp}/theirs" 2>/dev/null || : > "${tmp}/theirs"
+                  git merge-file --ours "${tmp}/ours" "${tmp}/base" "${tmp}/theirs" || true
+                  cp "${tmp}/ours" "${f}"
+                  rm -rf "${tmp}"
+                  git add -- "${f}"
+                fi
+              else
+                unresolved="${unresolved}${f}"$'\n'
+              fi
+            done <<< "$(git status --porcelain | grep -E '^(DD|AU|UD|UA|DU|AA|UU) ' || true)"
+
+            if [ -z "${unresolved}" ]; then
               git commit --no-edit
               merged=true
+            else
+              echo "Unresolvable conflicts:"
+              printf '%s' "${unresolved}"
             fi
           fi
 
